@@ -1,13 +1,13 @@
 # RejectedLoans-Dashboard
 Power BI dashboard analyzing rejected loan applications by DTI, risk score, employment length, and state
 
-## 📊 Project Overview
+## Project Overview
 
 This Power BI dashboard analyzes rejected loan applications to identify patterns and key factors contributing to loan rejections. The analysis explores relationships between loan rejections and borrower characteristics including debt-to-income ratio, risk score, employment length, and geographic location.
 
 **Dataset**: 755,474 rejected loan records
 
-## 🎯 Business Questions Addressed
+## Business Questions Addressed
 
 - How does debt-to-income ratio impact loan rejection rates?
 - What is the distribution of rejected loans by risk score?
@@ -26,7 +26,7 @@ This Power BI dashboard analyzes rejected loan applications to identify patterns
 | **Multi-dimensional Matrix** | Heatmap-style matrix with conditional formatting |
 | **Year Filter** | Slicer for filtering by application year |
 
-## 🛠️ Technical Details
+## Technical Details
 
 ### Data Processing
 - **Row Count**: 755,474 records
